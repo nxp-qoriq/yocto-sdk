@@ -46,6 +46,7 @@ Yocto branch and version
 ========================
 | Branch      | Version          |
 |-------------|------------------|
+| wrynose     | YP 6.0.4-lf-6.18.54|
 | wrynose     | YP 6.0.2-lf-6.18.37|
 | wrynose     | YP 6.0-lf-6.18.20|
 | whinlatter  | YP 5.3-lf-6.18.2 |
