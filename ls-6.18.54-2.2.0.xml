@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="community" fetch="https://github.com/Freescale"/>
+  <remote name="nxp-qoriq" fetch="https://github.com/nxp-qoriq"/>
+  <remote name="oe"        fetch="https://github.com/openembedded"/>
+  <remote name="ossystems" fetch="https://github.com/OSSystems"/>
+  <remote name="yp"        fetch="https://git.yoctoproject.org"/>
+
+  <project name="bitbake"           remote="oe" path="sources/bitbake"           revision="51fd94a67fa17650a9ff623492005972bbc7d26f" upstream="refs/tags/yocto-6.0.4" />
+  <project name="openembedded-core" remote="oe" path="sources/openembedded-core" revision="0f03c732a0a2d0506b41b1abe60b3f368b2300dc" upstream="refs/tags/yocto-6.0.4" />
+  <project name="meta-openembedded" remote="oe" path="sources/meta-openembedded" revision="f28a144aa0a0ae05ca2ee91e1aef6aa05f6a12db" upstream="wrynose" />
+
+  <project name="meta-yocto"          remote="yp" path="sources/meta-yocto"          revision="7c25b11156553145fa6b241a2d4f65d94438f804" upstream="refs/tags/yocto-6.0.4" />
+  <project name="meta-arm"            remote="yp" path="sources/meta-arm"            revision="673e8d7c5dcd14de58092eb73e6ecc5eee5c1735" upstream="wrynose" />
+  <project name="meta-virtualization" remote="yp" path="sources/meta-virtualization" revision="18d58082b2458cf85438ac6e0f2f1fd0153318cb" upstream="wrynose" />
+  <project name="meta-cloud-services" remote="yp" path="sources/meta-cloud-services" revision="0619483e7b7d7d0783e3b8fa64707a4e969fc5b2" upstream="wrynose" />
+  <project name="meta-selinux"        remote="yp" path="sources/meta-selinux"        revision="1c3a699f363167571ab39fecb0fe6f56691a4e20" upstream="wrynose" />
+
+  <project name="meta-browser" remote="ossystems" path="sources/meta-browser" revision="407e3ac990f5ed466cb76e5002f918860503799c" upstream="wrynose" />
+
+  <project name="meta-freescale"        remote="community" path="sources/meta-freescale"        revision="0d494991c90f33a16b9a39cd11bc817518aada03" upstream="wrynose" />
+  <project name="meta-freescale-distro" remote="community" path="sources/meta-freescale-distro" revision="9289f671dffc0311a5bb87f9175b94fcd5003788" upstream="wrynose" />
+
+  <project name="meta-qoriq" remote="nxp-qoriq" path="sources/meta-qoriq" revision="refs/tags/lf-6.18.54-2.2.0" upstream="wrynose">
+    <linkfile src="tools/setup-env" dest="setup-env"/>
+  </project>
+
+</manifest>
