@@ -1,3 +1,13 @@
+Date: 12/18/2026
+Release: 6.18.54-2.2.0
+- Kernel v6.18.54
+- OPTEE v4.11.0
+- DPAA Ethernet
+  - DPDMUX can now be created with a custom classification key size, with automatic fallback for older firmware.
+  - DPCI creation supports up to four priorities.
+  - DPMAC provides a richer set of statistics while remaining backward‑compatible with older MC releases.
+  - Automatic errata‑aware RCW generation
+
 Date: 9/30/2026
 Release: 6.18.37-2.1.0
 - Kernel v6.18.37
